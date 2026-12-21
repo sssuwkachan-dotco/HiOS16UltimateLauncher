@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hairline Icons (battery · solid) · MIT License · https://hairlineui.com/icons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:pathData="M6.61 5 L11.07 5 C15.30 5 16 5.66 16 9.65 L16 10.35 C16 14.34 15.30 15 11.07 15 L6.61 15 C2.58 15 2 14.34 2 10.35 L2 9.65 C2 5.66 2.58 5 6.61 5 Z"
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M16 8 L16.72 8 A1.75 1.75 0 0 1 18 9.75 L18 10.25 A1.75 1.75 0 0 1 16.72 12 L16 12"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

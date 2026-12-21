@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hairline Icons (wifi · outline) · MIT License · https://hairlineui.com/icons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:pathData="M2 8.04 A12.44 12.44 0 0 1 18 8.04 M4.60 11.14 A8.39 8.39 0 0 1 15.39 11.14 M7.21 14.26 A4.33 4.33 0 0 1 12.78 14.26"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M8.65,17.57 A1.35,1.35 0 1,0 11.35,17.57 A1.35,1.35 0 1,0 8.65,17.57 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

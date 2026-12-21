@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hairline Icons (grid-3x3 · outline) · MIT License · https://hairlineui.com/icons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:pathData="M5 2 L15 2 A3.2 3.2 0 0 1 18 5 L18 15 A3.2 3.2 0 0 1 15 18 L5 18 A3.2 3.2 0 0 1 2 15 L2 5 A3.2 3.2 0 0 1 5 2 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M7 2 L7 18 M13 2 L13 18 M2 7 L18 7 M2 13 L18 13"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

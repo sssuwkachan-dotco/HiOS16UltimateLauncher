@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hairline Icons (eye-off · outline) · MIT License · https://hairlineui.com/icons -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <path
+        android:pathData="M2.26 10.94 C1.84 10.36 1.84 9.63 2.26 9.05 C4.35 6.02 7.07 4.24 10 4.24 C12.92 4.24 15.64 6.02 17.74 9.05 C18.15 9.63 18.15 10.36 17.74 10.94 C15.64 13.97 12.92 15.75 10 15.75 C7.07 15.75 4.35 13.97 2.26 10.94 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M7.13,10 A2.87,2.87 0 1,0 12.87,10 A2.87,2.87 0 1,0 7.13,10 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M3.20 3.20 L16.79 16.79"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
