@@ -27,7 +27,8 @@ A flagship-grade, native Kotlin Android home launcher engineered with wallpaper-
 
 ## Build
 
-Push to GitHub to run `.github/workflows/android.yml` (`gradle assembleDebug` on JDK 17) and download `HiOS16-Ultimate-Launcher-APK` from Actions Artifacts, or build locally with an Android SDK configured:
+Push to GitHub to run `.github/workflows/android.yml` (`gradle assembleDebug` on JDK 17) and download `HiOS16-Ultimate-Launcher-APK` from Actions Artifacts, or build locally with an Android 
+SDK configured:
 
 ```bash
 gradle assembleDebug
