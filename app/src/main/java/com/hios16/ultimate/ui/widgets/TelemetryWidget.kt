@@ -129,7 +129,7 @@ class TelemetryWidget @JvmOverloads constructor(
             scaleType = ImageView.ScaleType.FIT_CENTER
         }
         val ringFrame = FrameLayout(context).apply {
-            layoutParams = LayoutParams(ringSize, ringSize, Gravity.CENTER_HORIZONTAL)
+            layoutParams = LayoutParams(ringSize, ringSize).apply { gravity = Gravity.CENTER_HORIZONTAL }
             addView(ring)
             addView(iconView)
         }
@@ -423,7 +423,7 @@ class TelemetryWidget @JvmOverloads constructor(
 
     private fun openBatterySettings() {
         val attempts = listOf(
-            Intent(Settings.ACTION_POWER_USAGE_SUMMARY),
+            Intent(Intent.ACTION_POWER_USAGE_SUMMARY),
             Intent("android.settings.BATTERY_SAVER_SETTINGS"),
             Intent(Settings.ACTION_SETTINGS)
         )
