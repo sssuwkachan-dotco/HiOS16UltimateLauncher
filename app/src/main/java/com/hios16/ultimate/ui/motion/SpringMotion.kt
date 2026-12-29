@@ -164,7 +164,6 @@ object SpringMotion {
                     val fade = SpringAnimation(view, DynamicAnimation.ALPHA, 1f).apply {
                         spring.stiffness = SpringForce.STIFFNESS_LOW
                         spring.dampingRatio = SpringForce.DAMPING_RATIO_NO_BOUNCE
-                    }
                     val rise = SpringAnimation(view, DynamicAnimation.TRANSLATION_Y, 0f).apply {
                         spring.stiffness = SpringForce.STIFFNESS_LOW
                         spring.dampingRatio = SpringForce.DAMPING_RATIO_NO_BOUNCE
